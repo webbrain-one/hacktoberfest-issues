@@ -3,8 +3,8 @@ import type { Issue } from "../types";
 
 export const FILTER_ISSUES = (filters: FilterItems) => {
   return (issue: Issue) => {
-    const { goodFirstIssue, language } = filters;
-    if (!goodFirstIssue && (!language || language === '__NONE')) {
+    const { goodFirstIssue, language, unassigned } = filters;
+    if (!goodFirstIssue && (!language || language === '__NONE') && !unassigned) {
       return true;
     }
 
@@ -15,7 +15,8 @@ export const FILTER_ISSUES = (filters: FilterItems) => {
       (goodFirstIssue &&
         issue_labels.length > 0 &&
         (issue_labels.includes('good first issue') || issue_labels.includes('good-first-issue'))) ||
-      (language && issue_repo_languages.length > 0 && issue_repo_languages.includes(language.toLowerCase()))
+      (language && issue_repo_languages.length > 0 && issue_repo_languages.includes(language.toLowerCase())) ||
+      (unassigned && (!issue.assignees || issue.assignees.totalCount === 0))
     ) {
       return true;
     }

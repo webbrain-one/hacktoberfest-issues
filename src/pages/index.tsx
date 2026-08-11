@@ -22,6 +22,7 @@ const Home: NextPage<{} & IContributorsProps> = (props) => {
   const [filters, setFilters] = useState<FilterItems>({
     goodFirstIssue: false,
     language: undefined,
+    unassigned: false,
   });
 
   const [options, setOptions] = useState(INITIAL_DATA_OPTIONS);

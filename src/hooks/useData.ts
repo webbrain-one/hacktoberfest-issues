@@ -59,6 +59,7 @@ export const useData = (options: IOptions) => {
                     url, title, body, state, createdAt, number, updatedAt,
                     author { url, avatarUrl, login },
                     labels(first: 10) { nodes { name, color, id } },
+                    assignees(first: 1) { totalCount },
                     repository {
                       name, url, isInOrganization,
                       description: descriptionHTML,

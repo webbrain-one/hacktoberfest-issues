@@ -5,6 +5,7 @@ import { Select } from '../FormElements/Select';
 export interface FilterItems {
   goodFirstIssue: boolean;
   language: string | undefined;
+  unassigned: boolean;
 }
 
 type keysOfFormItems = keyof FilterItems;
@@ -40,6 +41,11 @@ export const FilterForm = (props: IFilterProps) => {
             label="Good First Issue"
             value={values.goodFirstIssue}
             setValue={(value) => setValue('goodFirstIssue', value)}
+          />
+          <Checkbox
+            label="Unassigned"
+            value={values.unassigned}
+            setValue={(value) => setValue('unassigned', value)}
           />
         </div>
       </form>

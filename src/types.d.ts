@@ -70,6 +70,7 @@ export interface Issue {
   number: number;
   author: Author;
   labels: Node<Label>;
+  assignees: { totalCount: number };
   repository: Repository;
 }
 
