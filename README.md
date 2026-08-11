@@ -1,3 +1,5 @@
+
+
 # Hacktoberfest Issues (WIP)
 
 Find the latest open issues that are tagged for [Hacktoberfest](https://hacktoberfest.com/) contribution.
@@ -11,7 +13,7 @@ Find the latest open issues that are tagged for [Hacktoberfest](https://hacktobe
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat" alt="PR's Welcome">
 </a>
 <a href="https://github.com/sponsors/Aru-Ku">
-  <img src="https://img.shields.io/badge/$-Sponser-ff69b4.svg?style=flat" alt="GitHub Sponsor">
+  <img src="https://img.shields.io/badge/$-Sponsor-ff69b4.svg?style=flat" alt="GitHub Sponsor">
 </a>
 
 ## This project is making use of
